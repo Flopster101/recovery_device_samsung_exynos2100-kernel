@@ -113,7 +113,10 @@ alias of:N*T*Csamsung,exynos2100-v2-wdtC* s3c2410_wdt
 alias platform:s3c2410-wdt s3c2410_wdt
 alias of:N*T*Csiliconmitus,sm5451 sm5451_charger
 alias of:N*T*Csiliconmitus,sm5451C* sm5451_charger
+alias of:N*T*Csiliconmitus,sm5451-sub sm5451_charger
+alias of:N*T*Csiliconmitus,sm5451-subC* sm5451_charger
 alias i2c:sm5451-charger sm5451_charger
+alias i2c:sm5451-charger-sub sm5451_charger
 alias platform:exynos-uart exynos_tty
 alias of:N*T*Csamsung,exynos-uart exynos_tty
 alias of:N*T*Csamsung,exynos-uartC* exynos_tty

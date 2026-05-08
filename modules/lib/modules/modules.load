@@ -246,6 +246,7 @@ fp_gw9558x.ko
 fp_qbt2000.ko
 sec_pd.ko
 sm5451-charger.ko
+sb-core.ko
 hall_ic_notifier.ko
 hall_ic.ko
 pwm-config.ko
@@ -256,8 +257,8 @@ broadcom-sensorhub.ko
 snvm.ko
 mfc_charger.ko
 synaptics_ts.ko
-sec_direct_charger.ko
 sec-battery.ko
+sec-direct-charger.ko
 isg5320a.ko
 pca9468-charger.ko
 slsi_ts.ko
